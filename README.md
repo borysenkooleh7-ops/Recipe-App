@@ -138,7 +138,7 @@ Visit http://localhost:3000/api-docs in your browser.
 
 ## 👥 Authors <a name="authors"></a>
 
-👤 **Kaung Myat Kyaw**
+👤 **Austin Kniga Bartlett**
 
 - Portfolio: [Portfolio](https://rhbarry.me)
 - GitHub: [GitHub](https://github.com/Rhaegar121)
